@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Brahim%20Taouala&fontSize=50&desc=Cybersecurity%20%7C%20Network%20Security%20%7C%20Fortinet&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,100:0891B2&height=220&section=header&text=Brahim%20Taouala&fontSize=52&fontColor=ffffff&fontAlignY=35&desc=Cybersecurity%20%7C%20Network%20Security%20%7C%20Fortinet&descSize=18&descAlignY=57" width="100%"/>
 
-### 🔐 Building secure and functional enterprise networks
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=0891B2&center=true&vCenter=true&width=650&lines=Building+secure+enterprise+networks;Fortinet+%7C+Cisco+%7C+Linux;Learning+SOC+%2F+Blue+Team" alt="Typing"/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Brahim_Taouala-0A66C2?style=for-the-badge)](https://linkedin.com/in/brahim-taouala)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Brahim_Taouala-0891B2?style=for-the-badge&labelColor=0C2D48)](https://linkedin.com/in/brahim-taouala)
 
 </div>
 
@@ -12,20 +12,11 @@
 
 ## 👤 About Me
 
-```python
-class Brahim:
-    def __init__(self):
-        self.name      = "Brahim Taouala"
-        self.location  = "Morocco 🇲🇦"
-        self.focus     = ["Network Security", "Fortinet", "Linux Administration"]
-        self.languages = ["Arabic (Native)", "French", "English"]
+I focus on designing and securing enterprise networks.
 
-    def current_status(self):
-        return "Designing and securing enterprise networks 🛡️"
-
-me = Brahim()
-print(me.current_status())
-```
+- 🔐 **Focus:** Network Security, Fortinet, Linux Administration
+- 📍 **Location:** Morocco 🇲🇦
+- 🌍 **Languages:** Arabic (Native), French, English
 
 ---
 
@@ -35,32 +26,32 @@ print(me.current_status())
 
 **Network Security (Fortinet)**
 
-![FortiGate](https://img.shields.io/badge/FortiGate-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)
-![FortiManager](https://img.shields.io/badge/FortiManager-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)
-![FortiAnalyzer](https://img.shields.io/badge/FortiAnalyzer-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)
+![FortiGate](https://img.shields.io/badge/FortiGate-0C2D48?style=for-the-badge&logo=fortinet&logoColor=22D3EE)
+![FortiManager](https://img.shields.io/badge/FortiManager-0C2D48?style=for-the-badge&logo=fortinet&logoColor=22D3EE)
+![FortiAnalyzer](https://img.shields.io/badge/FortiAnalyzer-0C2D48?style=for-the-badge&logo=fortinet&logoColor=22D3EE)
 
 **Networking (Cisco)**
 
-![Cisco](https://img.shields.io/badge/Cisco_Routing_&_Switching-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
-![Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-049fd9?style=for-the-badge&logo=cisco&logoColor=white)
-![GNS3](https://img.shields.io/badge/GNS3-5B8FB9?style=for-the-badge)
+![Cisco](https://img.shields.io/badge/Cisco_Routing_&_Switching-0C2D48?style=for-the-badge&logo=cisco&logoColor=22D3EE)
+![Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-0C2D48?style=for-the-badge&logo=cisco&logoColor=22D3EE)
+![GNS3](https://img.shields.io/badge/GNS3-0C2D48?style=for-the-badge)
 
 **Linux & Services**
 
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white)
-![Apache](https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white)
-![SSH](https://img.shields.io/badge/SSH-000000?style=for-the-badge&logo=openssh&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-0C2D48?style=for-the-badge&logo=ubuntu&logoColor=22D3EE)
+![Debian](https://img.shields.io/badge/Debian-0C2D48?style=for-the-badge&logo=debian&logoColor=22D3EE)
+![Apache](https://img.shields.io/badge/Apache-0C2D48?style=for-the-badge&logo=apache&logoColor=22D3EE)
+![SSH](https://img.shields.io/badge/SSH-0C2D48?style=for-the-badge&logo=openssh&logoColor=22D3EE)
 
 **Virtualization**
 
-![VMware](https://img.shields.io/badge/VMware_Workstation-607078?style=for-the-badge&logo=vmware&logoColor=white)
-![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white)
+![VMware](https://img.shields.io/badge/VMware_Workstation-0C2D48?style=for-the-badge&logo=vmware&logoColor=22D3EE)
+![VirtualBox](https://img.shields.io/badge/VirtualBox-0C2D48?style=for-the-badge&logo=virtualbox&logoColor=22D3EE)
 
 **Tools**
 
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-0C2D48?style=for-the-badge&logo=github&logoColor=22D3EE)
+![VS Code](https://img.shields.io/badge/VS_Code-0C2D48?style=for-the-badge&logo=visualstudiocode&logoColor=22D3EE)
 
 </div>
 
@@ -102,8 +93,8 @@ Configuration and administration of FortiGate firewalls:
 
 <div align="center">
 
-![NSE 1](https://img.shields.io/badge/Fortinet-NSE_1_Certified_in_Cybersecurity-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)
-![Cisco](https://img.shields.io/badge/Cisco-Networking_Basics-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![NSE 1](https://img.shields.io/badge/Fortinet-NSE_1_Certified_in_Cybersecurity-0891B2?style=for-the-badge&logo=fortinet&logoColor=22D3EE&labelColor=0C2D48)
+![Cisco](https://img.shields.io/badge/Cisco-Networking_Basics-0891B2?style=for-the-badge&logo=cisco&logoColor=22D3EE&labelColor=0C2D48)
 
 </div>
 
@@ -119,7 +110,17 @@ Configuration and administration of FortiGate firewalls:
 
 <div align="center">
 
-![Stats](https://github-readme-stats.vercel.app/api?username=Brahimtaouala&show_icons=true&theme=tokyonight)
+![Stats](https://github-readme-stats.vercel.app/api?username=Brahimtaouala&show_icons=true&bg_color=020617&title_color=22D3EE&icon_color=0891B2&text_color=E2E8F0&hide_border=true)
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+![Snake](https://raw.githubusercontent.com/Brahimtaouala/Brahimtaouala/output/snake.svg)
 
 </div>
 
@@ -129,3 +130,5 @@ Configuration and administration of FortiGate firewalls:
 - 🎓 Fortinet NSE 2 → NSE 3 → NSE 4 (FortiGate Administrator)
 - 🧪 Build and document network labs (GNS3 / Packet Tracer)
 - 🛡️ Learn SOC / Blue Team fundamentals
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,100:0891B2&height=120&section=footer" width="100%"/>
