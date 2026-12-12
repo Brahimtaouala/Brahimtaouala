@@ -15,8 +15,8 @@
 I focus on designing and securing enterprise networks.
 
 - 🔐 **Focus:** Network Security, Fortinet, Linux Administration
-- 📍 **Location:** Morocco 🇲🇦
-- 🌍 **Languages:** Arabic (Native), French, English
+- 📍 **Location:** casablanca
+- 🌍 **Languages:** Arabic, French, English
 
 ---
 
